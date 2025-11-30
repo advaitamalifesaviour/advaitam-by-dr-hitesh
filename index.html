@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Advaitam – A Life Saviour Group: Physiotherapy, rehabilitation, yoga therapy & certified first-aid training in Indore." />
+  <title>Advaitam – A Life Saviour Group</title>
+  <style>
+    :root{
+      --brand:#2E7D32;
+      --dark:#111;
+      --muted:#666;
+      --card:#f7f7f7;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;color:var(--dark);line-height:1.5}
+    header{background:var(--brand);color:#fff;padding:1.2rem;text-align:center}
+    header h1{margin:0;font-size:1.6rem}
+    header p{margin:0.25rem 0 0;font-size:0.95rem;opacity:0.95}
+    nav{background:#222;padding:0.6rem}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem;justify-content:center}
+    nav a{color:#fff;text-decoration:none;font-weight:600;font-size:0.95rem}
+    .hero{
+      background-image:url('https://via.placeholder.com/1400x450?text=Advaitam+Physiotherapy');
+      background-size:cover;background-position:center;color:#fff;padding:4rem 1rem;text-align:center;
+    }
+    .hero h2{margin:0;font-size:2rem}
+    .container{max-width:1100px;margin:0 auto;padding:2rem 1rem}
+    h2.section-title{font-size:1.3rem;margin:0 0 1rem}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+    .card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+    footer{background:#222;color:#fff;text-align:center;padding:1rem;font-size:0.9rem}
+    form{max-width:720px;margin:0 auto}
+    input,textarea{width:100%;padding:0.6rem;margin:0.4rem 0;border:1px solid #d0d0d0;border-radius:6px}
+    button{background:var(--brand);color:#fff;border:none;padding:0.6rem 1rem;border-radius:6px;cursor:pointer}
+    @media(max-width:600px){ .hero{padding:2.5rem 1rem} .hero h2{font-size:1.4rem} nav ul{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Advaitam – A Life Saviour Group</h1>
+    <p>Physiotherapy Clinic & First Aid Solutions — Dr. Hitesh Vishwakarma</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="hero" aria-label="Hero">
+    <div class="container">
+      <h2>Healing Right, Living Safe</h2>
+      <p style="opacity:0.95;margin-top:0.6rem">Trusted physiotherapy, rehabilitation and certified first-aid training in Indore.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">About Us</h2>
+      <p>Advaitam – A Life Saviour Group provides physiotherapy, yoga therapy, ergonomic consultation, home physiotherapy visits and certified first-aid workshops across Indore. We emphasize ethical patient care, recovery and workplace safety training for organisations.</p>
+    </section>
+
+    <section id="services" aria-labelledby="services-title" style="margin-top:1.5rem">
+      <h2 id="services-title" class="section-title">Our Services</h2>
+      <div class="services">
+        <div class="card"><h3>Physiotherapy Treatment</h3><p class="muted">Personalised programs for pain relief, rehabilitation and mobility.</p></div>
+        <div class="card"><h3>Home Physiotherapy</h3><p class="muted">Professional care delivered at your doorstep across Indore.</p></div>
+        <div class="card"><h3>Yoga Therapy</h3><p class="muted">Therapeutic yoga sessions for strength, balance and mental wellbeing.</p></div>
+        <div class="card"><h3>Ergonomic Consultation</h3><p class="muted">Workplace ergonomics, posture correction and injury prevention.</p></div>
+        <div class="card"><h3>First Aid Training</h3><p class="muted">Certified CPR and emergency response workshops for companies and institutions.</p></div>
+        <div class="card"><h3>Corporate Wellness</h3><p class="muted">On-site wellness programs for teams: ergonomics, yoga and safety.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title" style="margin-top:1.5rem">
+      <h2 id="contact-title" class="section-title">Contact Us</h2>
+      <p><strong>Address:</strong> Indore, Madhya Pradesh, India</p>
+      <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+      <p><strong>Email:</strong> advaitamclinic@gmail.com</p>
+
+      <form onsubmit="alert('Thank you — message not sent in this demo. Please contact via phone or email.'); return false;">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Advaitam – A Life Saviour Group | advaitam-by-dr-hitesh</p>
+  </footer>
+
+</body>
+</html>
